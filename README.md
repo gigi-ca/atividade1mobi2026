@@ -4,4 +4,3 @@ app simples para cotação dollar
 - HTML
 - CSS
 - JavaScripit
-- node
